@@ -1,4 +1,11 @@
+import { Console } from '@woowacourse/mission-utils';
+import { ERROR_MESSAGE } from '../lib/config/messages.js';
+
 export default class InputController {
+  constructor(inputView) {
+    this.inputView = inputView;
+  }
+
   async getInput(systemMessage, validate, parse) {
     while (true) {
       try {
